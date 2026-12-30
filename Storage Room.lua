@@ -11,15 +11,15 @@ local RunService = game:GetService("RunService")
 local Debris = game:GetService("Debris")
 local LocalPlayer = Players.LocalPlayer
 
-local DOOR_URL = "https://github.com/GmdRipper/Custom-Rooms/blob/main/Storage%20Door.rbxm.rbxm?raw=true"
+local DOOR_URL = "https://github.com/GmdRipper/Custom-Rooms/blob/main/Storage%20Door.rbxm?raw=true"
 local ROOM_URL = "https://github.com/GmdRipper/Custom-Rooms/blob/main/StorageRoom.rbxm?raw=true"
 
-local DOOR_FILE = "StorageDoor.rbxm"
-local ROOM_FILE = "StorageRoom.rbxm"
+local DOOR_FILE = "DoorsStorageDoor.rbxm"
+local ROOM_FILE = "DoorsStorageRoom.rbxm"
 
 local DOOR_OFFSET = 0.5
 local ROOM_OFFSET = 1
-local SPAWN_CHANCE = 0.30
+local SPAWN_CHANCE = 1.00
 
 local checkedRooms = {}
 local customAssetFn = getcustomasset or getsynasset
